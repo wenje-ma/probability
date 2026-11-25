@@ -2,11 +2,11 @@
 
 > **定义 1.1.1 ($\sigma$-代数)**
 > 
-> 设 $\Omega$ 非空, 称 $\mathcal{F}\subset\mathcal{P}\left(\Omega\right)$ 为 $\Omega$ 上的一个 $\sigma$-代数, 若满足: (1) $\Omega\in\mathcal{F}$; (2) 对补运算封闭: $A\in\mathcal{F}\Rightarrow{A}^{c}\in\mathcal{F}$; (3) 对可数并封闭: $\left\{A_{i}\right\}_{i=1}^{\infty}\subset\mathcal{F}\Rightarrow\bigcup_{i=1}^{\infty}A_{i}\in\mathcal{F}$. 由 $\cap_{i}A_{i}=\left(\cup_{i}A_{i}^{c}\right)^{c}$, $\sigma$-代数对可数交亦封闭. 此处"可数"指有限或可数无穷.
+> 设 $\Omega$ 非空, 称 $\mathcal{F}\subset\mathcal{P}\left(\Omega\right)$ 为 $\Omega$ 上的一个 $\sigma$-代数, 若满足: (1) $\Omega\in\mathcal{F}$; (2) 对补运算封闭: $A\in\mathcal{F}\Rightarrow{}A^{c}\in\mathcal{F}$; (3) 对可数并封闭: $\left\{A_{i}\right\}_{i=1}^{\infty}\subset\mathcal{F}\Rightarrow\bigcup_{i=1}^{\infty}A_{i}\in\mathcal{F}$. 由 $\cap_{i}A_{i}=\left(\cup_{i}A_{i}^{c}\right)^{c}$, $\sigma$-代数对可数交亦封闭. 此处"可数"指有限或可数无穷.
 
 > **定义 1.1.2 (代数)**
 > 
-> 设 $\Omega$ 非空, $\mathcal{F}\subset\mathcal{P}\left(\Omega\right)$. 称 $\mathcal{F}$ 为 $\Omega$ 上的一个代数, 若满足: (1) $\Omega\in\mathcal{F}$; (2) 对补运算封闭: $A\in\mathcal{F}\Rightarrow{A}^{c}\in\mathcal{F}$; (3) 对有限并封闭: $A,B\in\mathcal{F}\Rightarrow{A}\cup{B}\in\mathcal{F}$.
+> 设 $\Omega$ 非空, $\mathcal{F}\subset\mathcal{P}\left(\Omega\right)$. 称 $\mathcal{F}$ 为 $\Omega$ 上的一个代数, 若满足: (1) $\Omega\in\mathcal{F}$; (2) 对补运算封闭: $A\in\mathcal{F}\Rightarrow{}A^{c}\in\mathcal{F}$; (3) 对有限并封闭: $A,B\in\mathcal{F}\Rightarrow{}A\cup{}B\in\mathcal{F}$.
 
 > **定义 1.1.3 (概率空间与概率测度)**
 > 
@@ -23,7 +23,7 @@
 (1) 存在某个 $A_{j}$ 使 $A_{j}^{c}$ 可数, 则
 
 $$
-\left(\cup_{i}A_{i}\right)^{c}=\cap_{i}A_{i}^{c}\subset{A}_{j}^{c}
+\left(\cup_{i}A_{i}\right)^{c}=\cap_{i}A_{i}^{c}\subset{}A_{j}^{c}
 $$
 
 可数, 故 $\cup_{i}A_{i}\in\mathcal{F}$;
@@ -32,7 +32,7 @@ $$
 
 故 $\mathcal{F}$ 是 $\sigma$-代数.
 
-再证 $P$ 良定义. 若 $A$ 与 $A^{c}$ 同时可数, 则 $\mathbb{R}=A\cup{A}^{c}$ 可数, 与 $\mathbb{R}$ 不可数矛盾, 故"$A$ 可数"与"$A^{c}$ 可数"互斥, $P$ 的两种取值不会冲突.
+再证 $P$ 良定义. 若 $A$ 与 $A^{c}$ 同时可数, 则 $\mathbb{R}=A\cup{}A^{c}$ 可数, 与 $\mathbb{R}$ 不可数矛盾, 故"$A$ 可数"与"$A^{c}$ 可数"互斥, $P$ 的两种取值不会冲突.
 
 最后验证 $P$ 是概率测度 (**定义 1.1.3 (概率空间与概率测度)**). 显然 $P\left(\Omega\right)=1$ (因 $\Omega^{c}=\emptyset$ 可数). 设 $\left\{A_{i}\right\}$ 两两不交, 分两种情况:
 
@@ -42,10 +42,10 @@ $$
 P\left(\cup_{i}A_{i}\right)=0=\sum_{i}P\left(A_{i}\right).
 $$
 
-(2) 存在某个 $A_{j}^{c}$ 可数. 因 $A_{i}\cap{A}_{j}=\emptyset$ 蕴含 $A_{i}\subset{A}_{j}^{c}$ 对 $i\ne{j}$, 故每个 $i\ne{j}$ 的 $A_{i}$ 可数, $P\left(A_{i}\right)=0$; 又
+(2) 存在某个 $A_{j}^{c}$ 可数. 因 $A_{i}\cap{}A_{j}=\emptyset$ 蕴含 $A_{i}\subset{}A_{j}^{c}$ 对 $i\ne{}j$, 故每个 $i\ne{}j$ 的 $A_{i}$ 可数, $P\left(A_{i}\right)=0$; 又
 
 $$
-\left(\cup_{i}A_{i}\right)^{c}=\cap_{i}A_{i}^{c}\subset{A}_{j}^{c}
+\left(\cup_{i}A_{i}\right)^{c}=\cap_{i}A_{i}^{c}\subset{}A_{j}^{c}
 $$
 
 可数, 故 $P\left(\cup_{i}A_{i}\right)=1=P\left(A_{j}\right)$. 于是

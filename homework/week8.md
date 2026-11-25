@@ -10,7 +10,7 @@
 
 > **定理 2.2.3 ($L^{2}$ 弱大数定律)**
 > 
-> 若 $X_{1},X_{2},\dots$ 两两不相关, $EX_{i}=\mu$, $\mathrm{var}\left(X_{i}\right)\le{C}<\infty$, $S_{n}=X_{1}+\dots+X_{n}$, 则当 $n\to\infty$ 时 $S_{n}/n\to\mu$ 在 $L^{2}$ 中且依概率.
+> 若 $X_{1},X_{2},\dots$ 两两不相关, $EX_{i}=\mu$, $\mathrm{var}\left(X_{i}\right)\le{}C<\infty$, $S_{n}=X_{1}+\dots+X_{n}$, 则当 $n\to\infty$ 时 $S_{n}/n\to\mu$ 在 $L^{2}$ 中且依概率.
 
 ## 1
 
@@ -36,7 +36,7 @@ $$
 \frac{1}{n^{2}}\sum_{i=1}^{n}\mathrm{var}\left(X_{i}\right)\to0.
 $$
 
-由 $\mathrm{var}\left(X_{i}\right)/i\to0$, 对任意 $\varepsilon>0$ 存在 $N$ 使 $i\ge{N}$ 时 $\mathrm{var}\left(X_{i}\right)<\varepsilon{i}$. 于是
+由 $\mathrm{var}\left(X_{i}\right)/i\to0$, 对任意 $\varepsilon>0$ 存在 $N$ 使 $i\ge{}N$ 时 $\mathrm{var}\left(X_{i}\right)<\varepsilon{}i$. 于是
 
 $$
 \frac{1}{n^{2}}\sum_{i=1}^{n}\mathrm{var}\left(X_{i}\right)\le\frac{1}{n^{2}}\sum_{i<{}N}\mathrm{var}\left(X_{i}\right)+\frac{\varepsilon}{n^{2}}\sum_{i=N}^{n}i\le\frac{C}{n^{2}}+\frac{\varepsilon}{n^{2}}\cdot\frac{n\left(n+1\right)}{2},
@@ -62,26 +62,26 @@ $\blacksquare$
 
 ## 2
 
-$L^{2}$ 弱大数定律可推广到某些相依序列. 设 $EX_{n}=0$, 且当 $m\le{n}$ 时 $EX_{n}X_{m}\le{r}\left(n-m\right)$ (左边不加绝对值!), 其中 $r\left(k\right)\to0$ ($k\to\infty$). 证明 $\left(X_{1}+\dots+X_{n}\right)/n\to0$ 依概率.
+$L^{2}$ 弱大数定律可推广到某些相依序列. 设 $EX_{n}=0$, 且当 $m\le{}n$ 时 $EX_{n}X_{m}\le{}r\left(n-m\right)$ (左边不加绝对值!), 其中 $r\left(k\right)\to0$ ($k\to\infty$). 证明 $\left(X_{1}+\dots+X_{n}\right)/n\to0$ 依概率.
 
 ### 解答 2
 
 记 $S_{n}=X_{1}+\dots+X_{n}$. 因 $EX_{n}=0$, $E\left(S_{n}/n\right)=0$. 展开 $E\left(S_{n}^{2}\right)$:
 
 $$
-E\left(S_{n}^{2}\right)=\sum_{i=1}^{n}EX_{i}^{2}+\sum_{i\ne{j}}E\left(X_{i}X_{j}\right).
+E\left(S_{n}^{2}\right)=\sum_{i=1}^{n}EX_{i}^{2}+\sum_{i\ne{}j}E\left(X_{i}X_{j}\right).
 $$
 
-由假设取 $m=n=i$ 得 $EX_{i}^{2}\le{r}\left(0\right)$, 故对角项
+由假设取 $m=n=i$ 得 $EX_{i}^{2}\le{}r\left(0\right)$, 故对角项
 
 $$
-\sum_{i}EX_{i}^{2}\le{n}\,r\left(0\right).
+\sum_{i}EX_{i}^{2}\le{}n\,r\left(0\right).
 $$
 
-对交叉项, $i\ne{j}$ 时若 $i<{}j$ 直接由假设得 $E\left(X_{i}X_{j}\right)\le{r}\left(j-i\right)$; 若 $i>j$, 利用 $E\left(X_{i}X_{j}\right)=E\left(X_{j}X_{i}\right)$ 且 $j<{}i$, 由假设得 $E\left(X_{j}X_{i}\right)\le{r}\left(i-j\right)$. 故对一切 $i\ne{j}$ 有 $E\left(X_{i}X_{j}\right)\le{r}\left(\left|i-j\right|\right)$, 于是
+对交叉项, $i\ne{}j$ 时若 $i<{}j$ 直接由假设得 $E\left(X_{i}X_{j}\right)\le{}r\left(j-i\right)$; 若 $i>j$, 利用 $E\left(X_{i}X_{j}\right)=E\left(X_{j}X_{i}\right)$ 且 $j<{}i$, 由假设得 $E\left(X_{j}X_{i}\right)\le{}r\left(i-j\right)$. 故对一切 $i\ne{}j$ 有 $E\left(X_{i}X_{j}\right)\le{}r\left(\left|i-j\right|\right)$, 于是
 
 $$
-\sum_{i\ne{j}}E\left(X_{i}X_{j}\right)\le\sum_{i\ne{j}}r\left(\left|i-j\right|\right)=2\sum_{k=1}^{n-1}\left(n-k\right)r\left(k\right)\le2n\sum_{k=1}^{n-1}r\left(k\right).
+\sum_{i\ne{}j}E\left(X_{i}X_{j}\right)\le\sum_{i\ne{}j}r\left(\left|i-j\right|\right)=2\sum_{k=1}^{n-1}\left(n-k\right)r\left(k\right)\le2n\sum_{k=1}^{n-1}r\left(k\right).
 $$
 
 合并得

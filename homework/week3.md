@@ -27,16 +27,16 @@ $$
 再证每个可测函数 $f$ 属于 $\mathcal{M}$. 分解 $f=f^{+}-f^{-}$, 其中 $f^{+}=f\vee0$, $f^{-}=\left(-f\right)\vee0$. 对非负可测函数 $g$, 构造
 
 $$
-g_{n}\left(x\right)=\frac{\left[2^{n}g\left(x\right)\right]}{2^{n}}\wedge{n},
+g_{n}\left(x\right)=\frac{\left[2^{n}g\left(x\right)\right]}{2^{n}}\wedge{}n,
 $$
 
-其中 $\left[x\right]$ 为不超过 $x$ 的最大整数. $g_{n}$ 是取有限值的阶梯简单函数, 且 $g_{n}\uparrow{g}$ 逐点. 于是取
+其中 $\left[x\right]$ 为不超过 $x$ 的最大整数. $g_{n}$ 是取有限值的阶梯简单函数, 且 $g_{n}\uparrow{}g$ 逐点. 于是取
 
 $$
-f_{n}=f_{n}^{+}-f_{n}^{-},\quad{f}_{n}^{\pm}=\frac{\left[2^{n}f^{\pm}\right]}{2^{n}}\wedge{n}.
+f_{n}=f_{n}^{+}-f_{n}^{-},\quad{}f_{n}^{\pm}=\frac{\left[2^{n}f^{\pm}\right]}{2^{n}}\wedge{}n.
 $$
 
-$f_{n}$ 是两个简单函数之差, 仍是简单函数, 故 $f_{n}\in\mathcal{M}$; 又 $f_{n}\to{f}$ 逐点 (因 $f_{n}^{\pm}\to{f}^{\pm}$), 由 $\mathcal{M}$ 对逐点极限封闭知 $f\in\mathcal{M}$.
+$f_{n}$ 是两个简单函数之差, 仍是简单函数, 故 $f_{n}\in\mathcal{M}$; 又 $f_{n}\to{}f$ 逐点 (因 $f_{n}^{\pm}\to{}f^{\pm}$), 由 $\mathcal{M}$ 对逐点极限封闭知 $f\in\mathcal{M}$.
 
 综上, 可测函数类恰为包含简单函数且对逐点极限封闭的最小类.
 
@@ -51,21 +51,21 @@ $\blacksquare$
 $\left(\Leftarrow\right)$ 若 $Y=f\left(X\right)$ 且 $f$ 可测, 则对任意博雷尔集 $B$ 有
 
 $$
-\left\{Y\in{B}\right\}=\left\{X\in{f}^{-1}\left(B\right)\right\}\in\sigma\left(X\right)
+\left\{Y\in{}B\right\}=\left\{X\in{}f^{-1}\left(B\right)\right\}\in\sigma\left(X\right)
 $$
 
 (因 $f^{-1}\left(B\right)\in\mathcal{R}$, 见**公式 1.3.1 (由 $X$ 生成的 $\sigma$-代数)**), 故 $Y$ 关于 $\sigma\left(X\right)$ 可测.
 
-$\left(\Rightarrow\right)$ 设 $Y$ 关于 $\sigma\left(X\right)$ 可测. 先处理简单函数: 若 $\phi=\sum_{m}c_{m}\mathbf{1}_{B_{m}}$ 是 $\sigma\left(X\right)$-可测简单函数, 则 $B_{m}\in\sigma\left(X\right)$, 故 $B_{m}=\left\{X\in{C}_{m}\right\}$ (某 $C_{m}\in\mathcal{R}$), 于是
+$\left(\Rightarrow\right)$ 设 $Y$ 关于 $\sigma\left(X\right)$ 可测. 先处理简单函数: 若 $\phi=\sum_{m}c_{m}\mathbf{1}_{B_{m}}$ 是 $\sigma\left(X\right)$-可测简单函数, 则 $B_{m}\in\sigma\left(X\right)$, 故 $B_{m}=\left\{X\in{}C_{m}\right\}$ (某 $C_{m}\in\mathcal{R}$), 于是
 
 $$
-\phi=\sum_{m}c_{m}\mathbf{1}_{C_{m}}\left(X\right)=g\left(X\right),\quad{g}=\sum_{m}c_{m}\mathbf{1}_{C_{m}}\;\text{可测}.
+\phi=\sum_{m}c_{m}\mathbf{1}_{C_{m}}\left(X\right)=g\left(X\right),\quad{}g=\sum_{m}c_{m}\mathbf{1}_{C_{m}}\;\text{可测}.
 $$
 
 由解答 1, $Y$ 是 $\sigma\left(X\right)$-可测简单函数列 $\phi_{n}$ 的逐点极限, 每个 $\phi_{n}=g_{n}\left(X\right)$ 且 $g_{n}$ 可测. 令 $f=\limsup_{n}g_{n}$, 则 $f$ 可测 (**定理 1.3.7 (随机变量的极限运算)**), 且对每个 $\omega$,
 
 $$
-g_{n}\left(X\left(\omega\right)\right)\to{Y}\left(\omega\right),
+g_{n}\left(X\left(\omega\right)\right)\to{}Y\left(\omega\right),
 $$
 
 故
