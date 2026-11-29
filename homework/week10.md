@@ -4,9 +4,9 @@
 > 
 > 若 $0\le{}f_{n}$ 且 $f_{n}\uparrow{}f$ 逐点, 则 $\int{}f_{n}\,\mathrm{d}\mu\uparrow\int{}f\,\mathrm{d}\mu$.
 
-> **定理 1.6.4 (切比雪夫不等式)**
+> **定理 1.6.4 (Chebyshev 不等式)**
 > 
-> 若 $\phi:\mathbb{R}\to\mathbb{R}$ 非负, 非降, $\phi\left(a\right)>0$, 则 $P\left(X\ge{}a\right)\le{}E\phi\left(X\right)/\phi\left(a\right)$. 取 $\phi\left(y\right)=y$ 得马尔可夫不等式 $P\left(Y>a\right)\le{}EY/a$.
+> 若 $\phi:\mathbb{R}\to\mathbb{R}$ 非负, 非降, $\phi\left(a\right)>0$, 则 $P\left(X\ge{}a\right)\le{}E\phi\left(X\right)/\phi\left(a\right)$. 取 $\phi\left(y\right)=y$ 得 Markov 不等式 $P\left(Y>a\right)\le{}EY/a$.
 
 > **定理 1.6.9 (换元公式)**
 > 
@@ -70,7 +70,7 @@ $$
 H\left(X\right)=\int_{\left(-\infty,X\right]}h\left(y\right)\,\mathrm{d}y=\int_{-\infty}^{\infty}h\left(y\right)\mathbf{1}_{\left\{y\le{}X\right\}}\,\mathrm{d}y=\int_{-\infty}^{\infty}h\left(y\right)\mathbf{1}_{\left\{X\ge{}y\right\}}\,\mathrm{d}y.
 $$
 
-被积函数非负, 由托内利定理 (**定理 1.7.2 (富比尼/托内利定理)**) 交换期望与积分:
+被积函数非负, 由 Tonelli 定理 (**定理 1.7.2 (Fubini/Tonelli 定理)**) 交换期望与积分:
 
 $$
 EH\left(X\right)=\int_{-\infty}^{\infty}h\left(y\right)E\left[\mathbf{1}_{\left\{X\ge{}y\right\}}\right]\,\mathrm{d}y=\int_{-\infty}^{\infty}h\left(y\right)P\left(X\ge{}y\right)\,\mathrm{d}y.

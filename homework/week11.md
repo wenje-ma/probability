@@ -1,12 +1,12 @@
 # week11
 
-> **定理 1.6.4 (切比雪夫不等式)**
+> **定理 1.6.4 (Chebyshev 不等式)**
 > 
-> 若 $\phi:\mathbb{R}\to\mathbb{R}$ 非负, 非降, $\phi\left(a\right)>0$, 则 $P\left(X\ge{}a\right)\le{}E\phi\left(X\right)/\phi\left(a\right)$. 取 $\phi\left(y\right)=y$ 得马尔可夫不等式 $P\left(Y>a\right)\le{}EY/a$.
+> 若 $\phi:\mathbb{R}\to\mathbb{R}$ 非负, 非降, $\phi\left(a\right)>0$, 则 $P\left(X\ge{}a\right)\le{}E\phi\left(X\right)/\phi\left(a\right)$. 取 $\phi\left(y\right)=y$ 得 Markov 不等式 $P\left(Y>a\right)\le{}EY/a$.
 
-> **定理 1.7.2 (富比尼/托内利定理)**
+> **定理 1.7.2 (Fubini/Tonelli 定理)**
 > 
-> 对非负可测 $h$ 与任意随机变量 $X$, 若 $H\left(x\right)=\int_{\left(-\infty,x\right]}h\left(y\right)\,\mathrm{d}y$, 则由托内利定理
+> 对非负可测 $h$ 与任意随机变量 $X$, 若 $H\left(x\right)=\int_{\left(-\infty,x\right]}h\left(y\right)\,\mathrm{d}y$, 则由 Tonelli 定理
 
 > **引理 2.2.13 (矩的尾部公式)**
 > 
@@ -80,7 +80,7 @@ $$
 \left\{\left|X_{n}-X\right|>\varepsilon\right\}=\left\{g\left(\left|X_{n}-X\right|\right)>g\left(\varepsilon\right)\right\},
 $$
 
-由马尔可夫不等式 (**定理 1.6.4 (切比雪夫不等式)**),
+由 Markov 不等式 (**定理 1.6.4 (Chebyshev 不等式)**),
 
 $$
 P\left(\left|X_{n}-X\right|>\varepsilon\right)=P\left(g\left(\left|X_{n}-X\right|\right)>g\left(\varepsilon\right)\right)\le\frac{E\,g\left(\left|X_{n}-X\right|\right)}{g\left(\varepsilon\right)}=\frac{d\left(X_{n},X\right)}{g\left(\varepsilon\right)}\to0.
@@ -128,6 +128,6 @@ $$
 
 矛盾. 所以 $\sum_{n}P\left(A_{n}\right)=\infty$.
 
-由**定理 2.3.7 (第二博雷尔-坎泰利引理)** ($A_{n}$ 独立且 $\sum{}P\left(A_{n}\right)=\infty$), $P\left(A_{n}\;\text{无穷多次}\right)=1$.
+由**定理 2.3.7 (第二 Borel-Cantelli 引理)** ($A_{n}$ 独立且 $\sum{}P\left(A_{n}\right)=\infty$), $P\left(A_{n}\;\text{无穷多次}\right)=1$.
 
 $\blacksquare$

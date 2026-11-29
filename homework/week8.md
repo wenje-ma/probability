@@ -6,7 +6,7 @@
 
 > **引理 2.2.2 ($L^{p}$ 收敛蕴含依概率收敛)**
 > 
-> 若 $p>0$ 且 $E\left|Z_{n}\right|^{p}\to0$, 则 $Z_{n}\to0$ 依概率. 它是切比雪夫不等式取 $\phi\left(x\right)=x^{p}$ 的直接推论.
+> 若 $p>0$ 且 $E\left|Z_{n}\right|^{p}\to0$, 则 $Z_{n}\to0$ 依概率. 它是 Chebyshev 不等式取 $\phi\left(x\right)=x^{p}$ 的直接推论.
 
 > **定理 2.2.3 ($L^{2}$ 弱大数定律)**
 > 
@@ -96,6 +96,6 @@ $$
 \frac{1}{n}\sum_{k=1}^{n-1}r\left(k\right)\to0
 $$
 
-(切萨罗平均收敛). 故 $E\left(S_{n}/n\right)^{2}\to0$, 即 $S_{n}/n\to0$ 在 $L^{2}$ 中, 再由**引理 2.2.2 ($L^{p}$ 收敛蕴含依概率收敛)** 得 $S_{n}/n\to0$ 依概率.
+(Cesàro 平均收敛). 故 $E\left(S_{n}/n\right)^{2}\to0$, 即 $S_{n}/n\to0$ 在 $L^{2}$ 中, 再由**引理 2.2.2 ($L^{p}$ 收敛蕴含依概率收敛)** 得 $S_{n}/n\to0$ 依概率.
 
 $\blacksquare$

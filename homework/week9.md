@@ -4,9 +4,9 @@
 > 
 > 若 $0\le{}f_{n}$ 且 $f_{n}\uparrow{}f$ 逐点, 则 $\int{}f_{n}\,\mathrm{d}\mu\uparrow\int{}f\,\mathrm{d}\mu$.
 
-> **定理 1.6.4 (切比雪夫不等式)**
+> **定理 1.6.4 (Chebyshev 不等式)**
 > 
-> 若 $\phi:\mathbb{R}\to\mathbb{R}$ 非负, 非降, $\phi\left(a\right)>0$, 则 $P\left(X\ge{}a\right)\le{}E\phi\left(X\right)/\phi\left(a\right)$. 取 $\phi\left(y\right)=y$ 得马尔可夫不等式 $P\left(Y>a\right)\le{}EY/a$.
+> 若 $\phi:\mathbb{R}\to\mathbb{R}$ 非负, 非降, $\phi\left(a\right)>0$, 则 $P\left(X\ge{}a\right)\le{}E\phi\left(X\right)/\phi\left(a\right)$. 取 $\phi\left(y\right)=y$ 得 Markov 不等式 $P\left(Y>a\right)\le{}EY/a$.
 
 > **定理 1.6.9 (换元公式)**
 > 
@@ -30,7 +30,7 @@ $$
 I=\int_{0}^{1}f\left(x\right)\,\mathrm{d}x.
 $$
 
-用切比雪夫不等式估计 $P\left(\left|I_{n}-I\right|>a/n^{1/2}\right)$.
+用 Chebyshev 不等式估计 $P\left(\left|I_{n}-I\right|>a/n^{1/2}\right)$.
 
 ### 解答 1
 
@@ -58,7 +58,7 @@ $$
 \mathrm{var}\left(Y\right)=EY^{2}-\left(EY\right)^{2}\le{}EY^{2}.
 $$
 
-由切比雪夫不等式 (**定理 1.6.4 (切比雪夫不等式)**, 取 $\phi\left(x\right)=x^{2}$, 均值 $I$),
+由 Chebyshev 不等式 (**定理 1.6.4 (Chebyshev 不等式)**, 取 $\phi\left(x\right)=x^{2}$, 均值 $I$),
 
 $$
 P\left(\left|I_{n}-I\right|>a/n^{1/2}\right)\le\frac{\mathrm{var}\left(I_{n}\right)}{\left(a/n^{1/2}\right)^{2}}\le\frac{\sigma^{2}/n}{a^{2}/n}=\frac{\sigma^{2}}{a^{2}}.

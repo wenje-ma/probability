@@ -48,7 +48,7 @@ $\blacksquare$
 
 ### 解答 2
 
-$\left(\Leftarrow\right)$ 若 $Y=f\left(X\right)$ 且 $f$ 可测, 则对任意博雷尔集 $B$ 有
+$\left(\Leftarrow\right)$ 若 $Y=f\left(X\right)$ 且 $f$ 可测, 则对任意 Borel 集 $B$ 有
 
 $$
 \left\{Y\in{}B\right\}=\left\{X\in{}f^{-1}\left(B\right)\right\}\in\sigma\left(X\right)

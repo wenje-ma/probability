@@ -1,12 +1,12 @@
 # week7
 
-> **定理 1.7.2 (富比尼定理)**
+> **定理 1.7.2 (Fubini 定理)**
 > 
-> 若 $f\ge0$, 则 (托内利) $\int_{X}\int_{Y}f\,\mu_{2}\left(\mathrm{d}y\right)\mu_{1}\left(\mathrm{d}x\right)=\int_{X\times{}Y}f\,\mathrm{d}\left(\mu_{1}\times\mu_{2}\right)=\int_{Y}\int_{X}f\,\mu_{1}\left(\mathrm{d}x\right)\mu_{2}\left(\mathrm{d}y\right)$. 特别地, 非负情形可交换积分次序 (托内利).
+> 若 $f\ge0$, 则 (Tonelli) $\int_{X}\int_{Y}f\,\mu_{2}\left(\mathrm{d}y\right)\mu_{1}\left(\mathrm{d}x\right)=\int_{X\times{}Y}f\,\mathrm{d}\left(\mu_{1}\times\mu_{2}\right)=\int_{Y}\int_{X}f\,\mu_{1}\left(\mathrm{d}x\right)\mu_{2}\left(\mathrm{d}y\right)$. 特别地, 非负情形可交换积分次序 (Tonelli).
 
 > **定义 2.1.2 (独立随机变量)**
 > 
-> 随机变量 $X_{1},\dots,X_{n}$ 独立指对一切博雷尔集 $B_{1},\dots,B_{n}$ 有 $P\left(X_{1}\in{}B_{1},\dots,X_{n}\in{}B_{n}\right)=\prod_{i=1}^{n}P\left(X_{i}\in{}B_{i}\right)$. ## 1 设 $\mu$ 是 $\mathbb{R}$ 上的有限测度, $F\left(x\right)=\mu\left(\left(-\infty,x\right]\right)$. 证明 $$\int\left(F\left(x+c\right)-F\left(x\right)\right)\,\mathrm{d}x=c\mu\left(\mathbb{R}\right).$$ 由分布函数性质, $$F\left(x+c\right)-F\left(x\right)=\mu\left(\left(x,x+c\right]\right).$$ 于是 $$\int\left(F\left(x+c\right)-F\left(x\right)\right)\,\mathrm{d}x=\int\mu\left(\left(x,x+c\right]\right)\,\mathrm{d}x=\int\int\mathbf{1}_{\left(x,x+c\right]}\left(y\right)\,\mu\left(\mathrm{d}y\right)\,\mathrm{d}x.$$ 被积函数非负, 由托内利定理 (**定理 1.7.2 (富比尼定理)**) 交换积分次序: $$\int\int\mathbf{1}_{\left(x,x+c\right]}\left(y\right)\,\mu\left(\mathrm{d}y\right)\,\mathrm{d}x=\int\int\mathbf{1}_{y-c\le{}x<{}y}\,\mathrm{d}x\,\mu\left(\mathrm{d}y\right).$$ 对固定的 $y$, $$\int\mathbf{1}_{y-c\le{}x<{}y}\,\mathrm{d}x$$ 是长度为 $c$ 的区间 $\left[y-c,y\right)$ 的勒贝格测度, 等于 $c$. 故 $$\int\left(F\left(x+c\right)-F\left(x\right)\right)\,\mathrm{d}x=\int{}c\,\mu\left(\mathrm{d}y\right)=c\mu\left(\mathbb{R}\right).$$ $\blacksquare$
+> 随机变量 $X_{1},\dots,X_{n}$ 独立指对一切 Borel 集 $B_{1},\dots,B_{n}$ 有 $P\left(X_{1}\in{}B_{1},\dots,X_{n}\in{}B_{n}\right)=\prod_{i=1}^{n}P\left(X_{i}\in{}B_{i}\right)$. ## 1 设 $\mu$ 是 $\mathbb{R}$ 上的有限测度, $F\left(x\right)=\mu\left(\left(-\infty,x\right]\right)$. 证明 $$\int\left(F\left(x+c\right)-F\left(x\right)\right)\,\mathrm{d}x=c\mu\left(\mathbb{R}\right).$$ 由分布函数性质, $$F\left(x+c\right)-F\left(x\right)=\mu\left(\left(x,x+c\right]\right).$$ 于是 $$\int\left(F\left(x+c\right)-F\left(x\right)\right)\,\mathrm{d}x=\int\mu\left(\left(x,x+c\right]\right)\,\mathrm{d}x=\int\int\mathbf{1}_{\left(x,x+c\right]}\left(y\right)\,\mu\left(\mathrm{d}y\right)\,\mathrm{d}x.$$ 被积函数非负, 由 Tonelli 定理 (**定理 1.7.2 (Fubini 定理)**) 交换积分次序: $$\int\int\mathbf{1}_{\left(x,x+c\right]}\left(y\right)\,\mu\left(\mathrm{d}y\right)\,\mathrm{d}x=\int\int\mathbf{1}_{y-c\le{}x<{}y}\,\mathrm{d}x\,\mu\left(\mathrm{d}y\right).$$ 对固定的 $y$, $$\int\mathbf{1}_{y-c\le{}x<{}y}\,\mathrm{d}x$$ 是长度为 $c$ 的区间 $\left[y-c,y\right)$ 的 Lebesgue 测度, 等于 $c$. 故 $$\int\left(F\left(x+c\right)-F\left(x\right)\right)\,\mathrm{d}x=\int{}c\,\mu\left(\mathrm{d}y\right)=c\mu\left(\mathbb{R}\right).$$ $\blacksquare$
 
 ## 3
 
@@ -26,7 +26,7 @@ $$
 
 ### 解答 3
 
-对任意博雷尔集 $A_{1},\dots,A_{n}$, 由联合密度与托内利定理 (**定理 1.7.2 (富比尼定理)**, 被积函数非负可分离):
+对任意 Borel 集 $A_{1},\dots,A_{n}$, 由联合密度与 Tonelli 定理 (**定理 1.7.2 (Fubini 定理)**, 被积函数非负可分离):
 
 $$
 P\left(X_{1}\in{}A_{1},\dots,X_{n}\in{}A_{n}\right)=\int_{A_{1}\times\cdots\times{}A_{n}}f\left(x\right)\,\mathrm{d}x=\prod_{i=1}^{n}\int_{A_{i}}g_{i}\left(x_{i}\right)\,\mathrm{d}x_{i}.
@@ -62,7 +62,7 @@ $\blacksquare$
 
 ## 2
 
-设 $X\sim\mathrm{泊松}\left(\lambda\right)$, $Y\sim\mathrm{泊松}\left(\mu\right)$ 独立, 用卷积公式证明 $X+Y\sim\mathrm{泊松}\left(\lambda+\mu\right)$.
+设 $X\sim\mathrm{Poisson}\left(\lambda\right)$, $Y\sim\mathrm{Poisson}\left(\mu\right)$ 独立, 用卷积公式证明 $X+Y\sim\mathrm{Poisson}\left(\lambda+\mu\right)$.
 
 ### 解答 2
 
@@ -78,6 +78,6 @@ $$
 P\left(X+Y=n\right)=\frac{e^{-\left(\lambda+\mu\right)}}{n!}\sum_{m=0}^{n}\frac{n!}{m!\left(n-m\right)!}\lambda^{m}\mu^{n-m}=\frac{e^{-\left(\lambda+\mu\right)}}{n!}\left(\lambda+\mu\right)^{n}.
 $$
 
-这正是参数为 $\lambda+\mu$ 的泊松分布的概率质量函数 (**例 1.6.13 (泊松分布)**), 故 $X+Y\sim\mathrm{泊松}\left(\lambda+\mu\right)$.
+这正是参数为 $\lambda+\mu$ 的 Poisson 分布的概率质量函数 (**例 1.6.13 (Poisson 分布)**), 故 $X+Y\sim\mathrm{Poisson}\left(\lambda+\mu\right)$.
 
 $\blacksquare$
