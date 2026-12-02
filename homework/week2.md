@@ -2,11 +2,11 @@
 
 ## 2
 
-设 $F\left(x\right)=P\left(X\le{}x\right)$ 连续, 证明 $Y=F\left(X\right)$ 在 $\left(0,1\right)$ 上均匀分布, 即对 $y\in\left[0,1\right]$ 有 $P\left(Y\le{}y\right)=y$.
+设 $F(x)=P(X\le{}x)$ 连续, 证明 $Y=F(X)$ 在 $(0,1)$ 上均匀分布, 即对 $y\in[0,1]$ 有 $P(Y\le{}y)=y$.
 
 ## 3
 
-证明: 从 $\mathbb{R}^{d}\to\mathbb{R}$ 的连续函数是从 $\left(\mathbb{R}^{d},\mathcal{R}^{d}\right)$ 到 $\left(\mathbb{R},\mathcal{R}\right)$ 的可测映射.
+证明: 从 $\mathbb{R}^{d}\to\mathbb{R}$ 的连续函数是从 $(\mathbb{R}^{d},\mathcal{R}^{d})$ 到 $(\mathbb{R},\mathcal{R})$ 的可测映射.
 
 ## 4
 

@@ -2,7 +2,7 @@
 
 ## 1
 
-设 $\Omega=\mathbb{R}$, $\mathcal{F}$ 为所有满足"$A$ 或 $A^{c}$ 可数"的子集, $P\left(A\right)=0$ (若 $A$ 可数), $P\left(A\right)=1$ (若 $A^{c}$ 可数). 证明 $\left(\Omega,\mathcal{F},P\right)$ 是概率空间.
+设 $\Omega=\mathbb{R}$, $\mathcal{F}$ 为所有满足"$A$ 或 $A^{c}$ 可数"的子集, $P(A)=0$ (若 $A$ 可数), $P(A)=1$ (若 $A^{c}$ 可数). 证明 $(\Omega,\mathcal{F},P)$ 是概率空间.
 
 ## 2
 

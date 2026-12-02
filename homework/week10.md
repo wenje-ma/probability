@@ -9,13 +9,13 @@
 推广**引理 2.2.13 (矩的尾部公式)** 证明: 若
 
 $$
-H\left(x\right)=\int_{\left(-\infty,x\right]}h\left(y\right)\,\mathrm{d}y
+H(x)=\int_{(-\infty,x]}h(y)\,\mathrm{d}y
 $$
 
-且 $h\left(y\right)\ge0$, 则
+且 $h(y)\ge0$, 则
 
 $$
-EH\left(X\right)=\int_{-\infty}^{\infty}h\left(y\right)P\left(X\ge{}y\right)\,\mathrm{d}y.
+EH(X)=\int_{-\infty}^{\infty}h(y)P(X\ge{}y)\,\mathrm{d}y.
 $$
 
-特别情形 $H\left(x\right)=\exp\left(\theta{}x\right)$ ($\theta>0$) 时给出相应结论.
+特别情形 $H(x)=\exp(\theta{}x)$ ($\theta>0$) 时给出相应结论.
