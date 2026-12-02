@@ -9,7 +9,7 @@
 推广**引理 2.2.13 (矩的尾部公式)** 证明: 若
 
 $$
-H(x)=\int_{(-\infty,x]}h(y)\,\mathrm{d}y
+H(x)=\int_{\left(-\infty,x\right]}h(y)\,\mathrm{d}y
 $$
 
 且 $h(y)\ge0$, 则

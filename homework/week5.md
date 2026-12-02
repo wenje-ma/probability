@@ -25,7 +25,7 @@ $$
 对一切 $A\in\mathcal{R}$. 仿照**定理 1.6.9 (换元公式)** 的分步证法, 证明对满足 $g\ge0$ 或
 
 $$
-\int\left|g(x)\right|\,\mu(\mathrm{d}x)<\infty
+\int\lvert{}g(x)\rvert\,\mu(\mathrm{d}x)<\infty
 $$
 
 的 $g$, 有
