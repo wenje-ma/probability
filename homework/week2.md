@@ -6,8 +6,8 @@
 
 ## 3
 
-证明: 从 $\mathbb{R}^{d}\to\mathbb{R}$ 的连续函数是从 $(\mathbb{R}^{d},\mathcal{R}^{d})$ 到 $(\mathbb{R},\mathcal{R})$ 的可测映射.
+证明: 从 $\bb{R}^{d}\to\bb{R}$ 的连续函数是从 $(\bb{R}^{d},\cal{R}^{d})$ 到 $(\bb{R},\cal{R})$ 的可测映射.
 
 ## 4
 
-证明: $\mathcal{R}^{d}$ 是使所有连续函数都可测的最小 $\sigma$-代数.
+证明: $\cal{R}^{d}$ 是使所有连续函数都可测的最小 $\sigma$-代数.
