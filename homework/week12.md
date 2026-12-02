@@ -6,7 +6,7 @@
 
 ## 2
 
-设 $g\ge0$ 连续. 若 $X_{n}arrow{}X_{\infty}$, 证明
+设 $g\ge0$ 连续. 若 $X_{n}\Rightarrow{}X_{\infty}$, 证明
 
 $$
 \liminf_{n\to\infty}Eg(X_{n})\ge{}Eg(X_{\infty}).

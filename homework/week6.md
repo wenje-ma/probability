@@ -5,7 +5,7 @@
 若
 
 $$
-\int_{X}\int_{Y}|f(x,y)|\,\mu_{2}(\mathrm{d}y)\mu_{1}(\mathrm{d}x)<\infty,
+\int_{X}\int_{Y}\left|f(x,y)\right|\,\mu_{2}(\mathrm{d}y)\mu_{1}(\mathrm{d}x)<\infty,
 $$
 
 证明

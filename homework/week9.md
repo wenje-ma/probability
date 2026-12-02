@@ -5,7 +5,7 @@
 设 $f$ 是 $[0,1]$ 上的可测函数且
 
 $$
-\int_{0}^{1}|f(x)|^{2}\,\mathrm{d}x<\infty.
+\int_{0}^{1}\left|f(x)\right|^{2}\,\mathrm{d}x<\infty.
 $$
 
 $U_{1},U_{2},\dots$ 独立且均服从 $[0,1]$ 上的均匀分布,
@@ -18,7 +18,7 @@ $$
 I=\int_{0}^{1}f(x)\,\mathrm{d}x.
 $$
 
-用 Chebyshev 不等式估计 $P(|I_{n}-I|>a/n^{1/2})$.
+用 Chebyshev 不等式估计 $P(\left|I_{n}-I\right|>a/n^{1/2})$.
 
 ## 2
 
