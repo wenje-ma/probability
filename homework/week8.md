@@ -2,7 +2,7 @@
 
 ## 1
 
-设 $X_{1},X_{2},\dots$ 两两不相关, $EX_{i}=\mu_{i}$, 且当 $i\to\infty$ 时 $\rm{var}(X_{i})/i\to0$. 设 $S_{n}=X_{1}+\dots+X_{n}$, $\nu_{n}=ES_{n}/n$. 证明当 $n\to\infty$ 时 $S_{n}/n-\nu_{n}\to0$ 在 $L^{2}$ 中且依概率.
+设 $X_{1},X_{2},\dots$ 两两不相关, $EX_{i}=\mu_{i}$, 且当 $i\to\infty$ 时 $\mathrm{var}(X_{i})/i\to0$. 设 $S_{n}=X_{1}+\dots+X_{n}$, $\nu_{n}=ES_{n}/n$. 证明当 $n\to\infty$ 时 $S_{n}/n-\nu_{n}\to0$ 在 $L^{2}$ 中且依概率.
 
 ## 2
 

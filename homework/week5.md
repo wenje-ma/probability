@@ -11,7 +11,7 @@ $$
 证明当 $n\uparrow\infty$ 时
 
 $$
-\sum_{m=1}^{\infty}\fr{m}{2^{n}}\mu(E_{n,m})\uparrow\int{}f\,\rm{d}\mu.
+\sum_{m=1}^{\infty}\frac{m}{2^{n}}\mu(E_{n,m})\uparrow\int{}f\,\mathrm{d}\mu.
 $$
 
 ## 1
@@ -19,17 +19,17 @@ $$
 设概率测度 $\mu$ 满足
 
 $$
-\mu(A)=\int_{A}f(x)\,\rm{d}x
+\mu(A)=\int_{A}f(x)\,\mathrm{d}x
 $$
 
-对一切 $A\in\cal{R}$. 仿照**定理 1.6.9 (换元公式)** 的分步证法, 证明对满足 $g\ge0$ 或
+对一切 $A\in\mathcal{R}$. 仿照**定理 1.6.9 (换元公式)** 的分步证法, 证明对满足 $g\ge0$ 或
 
 $$
-\int\lv{}g(x)\rv\,\mu(\rm{d}x)<\infty
+\int\lvert{}g(x)\rvert\,\mu(\mathrm{d}x)<\infty
 $$
 
 的 $g$, 有
 
 $$
-\int{}g(x)\,\mu(\rm{d}x)=\int{}g(x)f(x)\,\rm{d}x.
+\int{}g(x)\,\mu(\mathrm{d}x)=\int{}g(x)f(x)\,\mathrm{d}x.
 $$

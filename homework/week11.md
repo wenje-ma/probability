@@ -5,7 +5,7 @@
 证明 (a)
 
 $$
-d(X,Y)=E(\fr{\lv{}X-Y\rv}{1+\lv{}X-Y\rv})
+d(X,Y)=E(\frac{\lvert{}X-Y\rvert}{1+\lvert{}X-Y\rvert})
 $$
 
 在随机变量集合上定义了一个度量, 即满足:
