@@ -5,13 +5,13 @@
 若
 
 $$
-\int_{X}\int_{Y}\lvert{}f(x,y)\rvert\,\mu_{2}(\mathrm{d}y)\mu_{1}(\mathrm{d}x)<\infty,
+\int_{X}\int_{Y}\lvert{}f(x,y)\rvert\,\mu_{2}(dy)\mu_{1}(dx)<\infty,
 $$
 
 证明
 
 $$
-\int_{X}\int_{Y}f(x,y)\,\mu_{2}(\mathrm{d}y)\mu_{1}(\mathrm{d}x)=\int_{X\times{}Y}f\,\mathrm{d}(\mu_{1}\times\mu_{2})=\int_{Y}\int_{X}f(x,y)\,\mu_{1}(\mathrm{d}x)\mu_{2}(\mathrm{d}y).
+\int_{X}\int_{Y}f(x,y)\,\mu_{2}(dy)\mu_{1}(dx)=\int_{X\times{}Y}f\,d(\mu_{1}\times\mu_{2})=\int_{Y}\int_{X}f(x,y)\,\mu_{1}(dx)\mu_{2}(dy).
 $$
 
 ## 2

@@ -5,7 +5,7 @@
 设 $(X_{1},\dots,X_{n})$ 有密度 $f(x_{1},\dots,x_{n})$, 即
 
 $$
-P((X_{1},\dots,X_{n})\in{}A)=\int_{A}f(x)\,\mathrm{d}x
+P((X_{1},\dots,X_{n})\in{}A)=\int_{A}f(x)\,dx
 $$
 
 ($A\in\mathcal{R}^{n}$). 若 $f$ 可写成
