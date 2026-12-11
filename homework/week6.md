@@ -5,7 +5,7 @@
 若
 
 $$
-\int_{X}\int_{Y}\lvert{}f(x,y)\rvert\,\mu_{2}(dy)\mu_{1}(dx)<\infty,
+\int_{X}\int_{Y}|f(x,y)|\,\mu_{2}(dy)\mu_{1}(dx)<\infty,
 $$
 
 证明
